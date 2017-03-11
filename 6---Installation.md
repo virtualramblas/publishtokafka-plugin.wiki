@@ -1,1 +1,1 @@
-[To be edited]
+Once you got the hpi installer you can install it by logging to the Jenkins dashboard as administrator and then uploading it in the *Manage Jenkins -> Manage Plugins -> Advanced* tab.
