@@ -18,5 +18,5 @@ The following parameters can be configured for the plugin for each single build 
 * **Topic Name**: The name of the topic where to publish the build job execution data.  
 * **Exclude plugin**: When checked the execution of this step is skipped.  
 * **Change build status**: When checked the build status is set to FAILED any time the plugin execution fails. When unchecked (default) it doesn't affect the build job status.  
-Advanced configuration   
+### Advanced configuration   
 [To be completed]
