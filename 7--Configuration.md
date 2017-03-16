@@ -1,7 +1,8 @@
 ## Global Configuration  
 The following parameters can be configured for the plugin in the Jenkins global configuration area:  
-* Bootstrap Servers: A list of comma separated host:port pairs to use for establishing the initial connection to the Kafka cluster. No need to specify all of the nodes of the cluster. You need to add more than one just in case the first one in the list should be down at connection time.  
-* Metadata Broker List: A list of comma separated host:port pairs so that the producer can find one or more brokers to determine the leader for each topic. No need to specify the full set of brokers in the cluster. You need to include at least two in case the first in the list is not available.  
+* **Bootstrap Servers**: A list of comma separated host:port pairs to use for establishing the initial connection to the Kafka cluster. No need to specify all of the nodes of the cluster. You need to add more than one just in case the first one in the list should be down at connection time.  
+* **Metadata Broker List**: A list of comma separated host:port pairs so that the producer can find one or more brokers to determine the leader for each topic. No need to specify the full set of brokers in the cluster. You need to include at least two in case the first in the list is not available.  
+* **Acknowledge Number**: The number of acknowledgments the producer requires to have received before considering a request complete. Typical values are _0_ (wait for no acknowledgment), _1_ (the leader will write the record to its local log but will respond without awaiting full acknowledgement from all the followers), _all_ (the leader will wait for the full set of in-sync replicas to acknowledge the record).  
 [To be completed]  
   
 ## Plugin Configuration  
