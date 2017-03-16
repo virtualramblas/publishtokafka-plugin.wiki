@@ -24,5 +24,5 @@ The following parameters can be configured for the plugin for each single build 
 * **Max Idle Time**: Idle connections automatically close after the number of milliseconds specified in this field.  
 * **Request Timeout**: The maximum amount of time (in milliseconds) the client will wait for the response of a request.  
 * **Timeout**: The maximum amount of time (in milliseconds) the Kafka server will wait for acknowledgments from followers to meet the acknowledgment requirements the producer has specified with the **acks** configuration. If the requested number of acknowledgments are not met when the timeout elapses an error will be returned. Please be aware that this timeout is measured on the server side and does not include the network latency of the request.  
-
-[To be completed]
+* **Metadata Fetch Timeout**: The first time data is sent to a topic, the producer must fetch metadata in order to know which servers host the topic's partitions. This field specifies the maximum time (in milliseconds) for this fetch to succeed before throwing an exception back to the client.  
+* **Metadata Max Age**: The period of time (in milliseconds) after which a refresh of metadata is forced any way (even if no partition change happened).  
