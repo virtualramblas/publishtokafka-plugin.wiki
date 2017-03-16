@@ -19,4 +19,7 @@ The following parameters can be configured for the plugin for each single build 
 * **Exclude plugin**: When checked the execution of this step is skipped.  
 * **Change build status**: When checked the build status is set to FAILED any time the plugin execution fails. When unchecked (default) it doesn't affect the build job status.  
 ### Advanced configuration   
+* **Number of Retries**: The number of attempts the producer has to do when sending messages.  
+* **Client Id**: A string id to pass to the Kafka server when making requests in order to be able then to track the source of requests beyond just ip/port.  
+* **Max Idle Time**: Idle connections automatically close after the number of milliseconds specified in this field.  
 [To be completed]
